@@ -1,0 +1,178 @@
+[data-fls-exhibition] {
+  position: relative;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: auto 1fr auto;
+  row-gap: 1.25rem;
+}
+[data-fls-exhibition] .item-exhibitions__image {
+  align-self: flex-start;
+  aspect-ratio: 1/1;
+  width: 14.375rem;
+}
+[data-fls-exhibition] .item-exhibitions__body {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  justify-content: start;
+  row-gap: 0.75rem;
+}
+[data-fls-exhibition] .item-exhibitions__body {
+  padding-block: 0.5rem;
+}
+[data-fls-exhibition] .item-exhibitions__content {
+  display: flex;
+  flex-direction: column;
+}
+[data-fls-exhibition] .item-exhibitions__place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+[data-fls-exhibition] .item-exhibitions__place span {
+  position: relative;
+  padding-right: 2.1875rem;
+}
+[data-fls-exhibition] .item-exhibitions__place span:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0.625rem;
+  top: 50%;
+  width: 0.9375rem;
+  height: 0.0625rem;
+  background-color: #000;
+}
+[data-fls-exhibition] .item-exhibitions__place:not(:last-child) {
+  margin-bottom: 0.5rem;
+}
+[data-fls-exhibition] .item-exhibitions__title:not(:last-child) {
+  margin-bottom: 1.25rem;
+}
+[data-fls-exhibition] .item-exhibitions__text p:not(:last-child) {
+  margin-bottom: 0.5rem;
+}
+[data-fls-exhibition] .item-exhibitions__link {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  color: #db574d;
+  transition: color 0.5s;
+}
+[data-fls-exhibition] .item-exhibitions__link::before {
+  animation: arrow-diagonal 1.2s infinite linear;
+}
+[data-fls-exhibition] .item-exhibitions__link:hover {
+  color: rgba(16, 16, 16, 0.6);
+}
+[data-fls-exhibition] .item-exhibitions__link:hover::before {
+  animation: none;
+}
+[data-fls-exhibition] .item-exhibitions__date {
+  display: flex;
+  flex-direction: column;
+}
+[data-fls-exhibition] .item-exhibitions__date {
+  line-height: 1.2;
+  color: #db574d;
+}
+[data-fls-exhibition] .item-exhibitions__date span {
+  line-height: 1.1;
+}
+@media (max-width: 47.99875em) {
+  [data-fls-exhibition] .item-exhibitions__body {
+    column-gap: 1.25rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__body {
+    padding-inline: 1.25rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__body {
+    grid-template-columns: auto;
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    padding-left: 6.25e-8rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    font-size: 1.25rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__date span {
+    font-size: 2.5rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    position: absolute;
+    top: 0.25rem;
+    left: 0.25rem;
+    background-color: #eeedee;
+    backdrop-filter: blur(0.75rem);
+    align-items: center;
+    padding: 0.25rem 0.375rem;
+    border-radius: 0.25rem;
+  }
+}
+@media (max-width: 29.99875em) {
+  [data-fls-exhibition] {
+    grid-template-columns: auto;
+  }
+  [data-fls-exhibition] .item-exhibitions__image {
+    width: 100%;
+  }
+  [data-fls-exhibition] .item-exhibitions__body {
+    padding: 0;
+  }
+}
+@media (max-width: 20em) {
+  [data-fls-exhibition] {
+    padding-bottom: 1.25rem;
+  }
+}
+@media (min-width: 20em) and (max-width: 89.375em) {
+  [data-fls-exhibition] {
+    padding-bottom: clamp( 1.25rem , 0.7094594594625rem  +  2.7027027027vw , 3.125rem );
+  }
+}
+@media (min-width: 47.99875em) and (max-width: 89.375em) {
+  [data-fls-exhibition] .item-exhibitions__body {
+    column-gap: clamp( 1.25rem , -4.9852987825125rem  +  12.9905440923vw , 6.625rem );
+  }
+  [data-fls-exhibition] .item-exhibitions__body {
+    padding-inline: clamp( 1.25rem , -0.20006948430625rem  +  3.0210567657vw , 2.5rem );
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    padding-left: clamp( 6.25e-8rem , -4.78522916320625rem  +  9.9694871756vw , 4.125rem );
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    font-size: clamp( 1.25rem , 0.52496525785rem  +  1.5105283828vw , 1.875rem );
+  }
+  [data-fls-exhibition] .item-exhibitions__date span {
+    font-size: clamp( 2.5rem , -1.85020845291875rem  +  9.063170297vw , 6.25rem );
+  }
+}
+@media (min-width: 47.99875em) {
+  [data-fls-exhibition] .item-exhibitions__date {
+    align-items: flex-end;
+  }
+}
+@media (min-width: 89.375em) {
+  [data-fls-exhibition] {
+    padding-bottom: 3.125rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__body {
+    column-gap: 6.625rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__body {
+    padding-inline: 2.5rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    padding-left: 4.125rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__date {
+    font-size: 1.875rem;
+  }
+  [data-fls-exhibition] .item-exhibitions__date span {
+    font-size: 6.25rem;
+  }
+}

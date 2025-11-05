@@ -1,0 +1,269 @@
+.hero__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 2.1875rem;
+}
+.hero__container {
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.hero__container.--watcher-view {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease 0.2s, opacity 1.2s ease 0.2s;
+}
+.hero__date {
+  font-size: 1.375rem;
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.--watcher-view .hero__date {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease 0.35s, opacity 1.2s ease 0.35s;
+}
+.hero__date:not(:last-child) {
+  margin-bottom: 1rem;
+}
+.hero__title {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.--watcher-view .hero__title {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease 0.55s, opacity 1.2s ease 0.55s;
+}
+.hero__image {
+  margin-top: -5%;
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.--watcher-view .hero__image {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease 0.75s, opacity 1.2s ease 0.75s;
+}
+
+.gettickets__container {
+  max-width: 64.375rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto 64%; /* 640/1000 */
+  justify-content: space-between;
+  align-items: start;
+  gap: 1.25rem;
+}
+.gettickets__container {
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.gettickets__container.--watcher-view {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease 0.2s, opacity 1.2s ease 0.2s;
+}
+.gettickets__button {
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.--watcher-view .gettickets__button {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease 0.35s, opacity 1.2s ease 0.35s;
+}
+.gettickets__button:not(:last-child) {
+  margin-bottom: 1rem;
+}
+.gettickets__content {
+  opacity: 0;
+  translate: 0 1.25rem;
+}
+.--watcher-view .gettickets__content {
+  translate: 0 0;
+  opacity: 1;
+  transition: translate 1.2s ease, opacity 1.2s ease;
+}
+
+.content-gettickets__title {
+  position: sticky;
+}
+.content-gettickets__title {
+  background-color: #eeedee;
+}
+.content-gettickets__title {
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.content-gettickets__text {
+  font-size: 1.125rem;
+}
+.table-content__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+}
+.table-content__row:not(:last-child) {
+  border-bottom: 0.0625rem solid rgba(16, 16, 16, 0.1);
+}
+.table-content__label {
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #db574d;
+}
+.table-content__value {
+  line-height: 1.6;
+  text-transform: capitalize;
+  text-align: right;
+}
+.table-content__link {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+  color: #db574d;
+  transition: color 0.5s;
+}
+.table-content__link::before {
+  animation: arrow-diagonal 1.2s infinite linear;
+}
+.table-content__link:hover {
+  color: rgba(16, 16, 16, 0.6);
+}
+.table-content__link:hover::before {
+  animation: none;
+}
+@media (max-width: 55em) {
+  .gettickets__container {
+    grid-template-columns: auto;
+  }
+  .gettickets__button {
+    order: 1;
+    justify-self: center;
+  }
+  .gettickets__info {
+    margin-bottom: 3.125rem;
+  }
+}
+@media (max-width: 47.99875em) {
+  .hero__container {
+    margin-inline: -0.9375rem;
+  }
+}
+@media (max-width: 20em) {
+  .page__hero {
+    margin-bottom: 2.5rem;
+  }
+  .gettickets__content:not(:last-child) {
+    margin-bottom: 2.5rem;
+  }
+  .content-gettickets__title {
+    top: 3.75rem;
+  }
+  .content-gettickets__title {
+    font-size: 1.5rem;
+  }
+  .content-gettickets__title:not(:last-child) {
+    padding-bottom: 1.25rem;
+  }
+  .content-gettickets__text p:not(:last-child) {
+    margin-bottom: 0.75rem;
+  }
+  .table-content__row {
+    font-size: 1rem;
+  }
+  .table-content__row:not(:last-child) {
+    padding-bottom: 0.625rem;
+  }
+  .table-content__row:not(:first-child) {
+    padding-top: 0.625rem;
+  }
+}
+@media (min-width: 20em) and (max-width: 89.375em) {
+  .page__hero {
+    margin-bottom: clamp( 2.5rem , 1.49099099099375rem  +  5.045045045vw , 6rem );
+  }
+  .gettickets__content:not(:last-child) {
+    margin-bottom: clamp( 2.5rem , 1.49099099099375rem  +  5.045045045vw , 6rem );
+  }
+  .content-gettickets__title {
+    top: clamp( 3.75rem , 3.3896396396375rem  +  1.8018018018vw , 5rem );
+  }
+  .content-gettickets__title {
+    font-size: clamp( 1.5rem , 1.39189189189375rem  +  0.5405405405vw , 1.875rem );
+  }
+  .content-gettickets__title:not(:last-child) {
+    padding-bottom: clamp( 1.25rem , 0.8896396396375rem  +  1.8018018018vw , 2.5rem );
+  }
+  .content-gettickets__text p:not(:last-child) {
+    margin-bottom: clamp( 0.75rem , 0.425675675675rem  +  1.6216216216vw , 1.875rem );
+  }
+  .table-content__row {
+    font-size: clamp( 1rem , 0.9639639639625rem  +  0.1801801802vw , 1.125rem );
+  }
+  .table-content__row:not(:last-child) {
+    padding-bottom: clamp( 0.625rem , 0.22860360360625rem  +  1.981981982vw , 2rem );
+  }
+  .table-content__row:not(:first-child) {
+    padding-top: clamp( 0.625rem , 0.22860360360625rem  +  1.981981982vw , 2rem );
+  }
+}
+@media (min-width: 55em) and (min-width: 89.375em) {
+  .gettickets__button {
+    top: 6.25rem;
+  }
+}
+@media (min-width: 55em) and (min-width: 20em) and (max-width: 89.375em) {
+  .gettickets__button {
+    top: clamp( 5rem , 4.6396396396375rem  +  1.8018018018vw , 6.25rem );
+  }
+}
+@media (min-width: 55em) and (max-width: 20em) {
+  .gettickets__button {
+    top: 5rem;
+  }
+}
+@media (min-width: 55em) {
+  .gettickets__button {
+    position: sticky;
+  }
+}
+@media (min-width: 89.375em) {
+  .page__hero {
+    margin-bottom: 6rem;
+  }
+  .gettickets__content:not(:last-child) {
+    margin-bottom: 6rem;
+  }
+  .content-gettickets__title {
+    top: 5rem;
+  }
+  .content-gettickets__title {
+    font-size: 1.875rem;
+  }
+  .content-gettickets__title:not(:last-child) {
+    padding-bottom: 2.5rem;
+  }
+  .content-gettickets__text p:not(:last-child) {
+    margin-bottom: 1.875rem;
+  }
+  .table-content__row {
+    font-size: 1.125rem;
+  }
+  .table-content__row:not(:last-child) {
+    padding-bottom: 2rem;
+  }
+  .table-content__row:not(:first-child) {
+    padding-top: 2rem;
+  }
+}

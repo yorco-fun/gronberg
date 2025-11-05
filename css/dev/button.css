@@ -1,0 +1,37 @@
+.button {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.625rem;
+  padding: 1rem 1.25rem;
+  border-radius: 6.25rem;
+  border: 0.0625rem solid #db574d;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  color: #db574d;
+  transition: color 0.5s, background-color 0.5s;
+}
+.button::before {
+  margin-top: -0.875rem;
+  font-size: 1.625rem;
+  animation: arrow-move 1s infinite linear;
+}
+.button--fw {
+  width: 100%;
+}
+@media (max-width: 29.99875em) {
+  .button {
+    width: 100%;
+  }
+}
+@media (any-hover: hover) {
+  .button:hover {
+    color: #fff;
+    background-color: #db574d;
+  }
+  .button:hover::before {
+    animation: none;
+  }
+}

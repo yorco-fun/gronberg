@@ -1,0 +1,32 @@
+[data-fls-scrolldown] {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.3125rem;
+  margin-top: -4.75rem;
+}
+[data-fls-scrolldown] span {
+  margin-bottom: 0.9375rem;
+  transition: color 0.5s;
+}
+[data-fls-scrolldown]::before {
+  content: "";
+  background: url("../assets/img/hero/arrow-large.svg") 0 bottom/100% no-repeat;
+  width: 1.25rem;
+  height: 10.25rem;
+  animation: scroll 2s infinite linear;
+}
+@media (max-width: 20em) {
+  [data-fls-scrolldown] {
+    margin-right: 1.25rem;
+  }
+}
+@media (min-width: 20em) and (max-width: 89.375em) {
+  [data-fls-scrolldown] {
+    margin-right: clamp( 1.25rem , -0.19144144144375rem  +  7.2072072072vw , 6.25rem );
+  }
+}
+@media (min-width: 89.375em) {
+  [data-fls-scrolldown] {
+    margin-right: 6.25rem;
+  }
+}
